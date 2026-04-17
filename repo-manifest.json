@@ -1,0 +1,124 @@
+{
+  "event": {
+    "name": "hack25",
+    "slug": "hack25",
+    "repo": "hack25",
+    "topics": [
+      "solution-centre",
+      "hack25",
+      "github",
+      "microsoft-azure",
+      "power-platform",
+      "python",
+      "hackathon",
+      "innovation",
+      "data",
+      "artificial-intelligence",
+      "collaboration",
+      "prototyping",
+      "challenge1",
+      "large-language-models",
+      "natural-language-processing",
+      "project-assurance",
+      "automation",
+      "evidence-management",
+      "assurance",
+      "llm"
+    ],
+    "technologies": [
+      "GitHub",
+      "Microsoft Azure",
+      "Power Platform",
+      "Python",
+      "Large Language Models",
+      "Natural Language Processing",
+      "HTML",
+      "JavaScript",
+      "D3.js",
+      "Microsoft Copilot",
+      "Microsoft Excel",
+      "Power Query",
+      "CSV",
+      "Data Analysis",
+      "Prompt Engineering",
+      "JSON",
+      "Power BI",
+      "ChatGPT",
+      "Word Documents",
+      "Ollama",
+      "DeepSeek-R1",
+      "LangChain",
+      "Streamlit",
+      "Tesseract OCR",
+      "Agentic AI",
+      "Email Automation",
+      "Data Visualisation",
+      "Data Analytics",
+      "Presentation",
+      "Video"
+    ]
+  },
+  "visibility": {
+    "event_repo": "public",
+    "team_repos": "public"
+  },
+  "repos": [
+    {
+      "type": "team",
+      "challenge_name": "Risk Register Regulator: Agentic Review",
+      "challenge_description": "This challenge focuses on improving the effectiveness of project risk management by using agentic AI to automatically review risk registers, identify quality issues and opportunities, and prompt action. Teams are invited to design a prototype that applies AI personas to assess risk data, generate tailored and actionable feedback, and issue automated email nudges to relevant stakeholders. The approach aims to create a closed\u2011loop system that improves risk data quality, drives timely mitigation activity, and visualises change over time, enabling organisations to demonstrate tangible return on investment from automated risk assurance.",
+      "challenge_slug": "challenge3",
+      "team_name": "RIO Co\u2011lab",
+      "team_slug": "b",
+      "name": "hack25-rio-co-lab",
+      "child_repo_path": "submissions/hack25-challenge3-b",
+      "url": "https://github.com/Projecting-Success-Solutions-Portal/hack25-rio-co-lab.git",
+      "description": "RIO Co\u2011lab built the RIO Co\u2011lab, a multi\u2011agent risk\u2011register analysis and visualisation solution that applies specialist AI agents to identify themes, assess data quality, summarise change, and surface actionable insights across project and portfolio risk registers.",
+      "key_outcomes": "Expected to improve the quality and usability of risk registers, accelerate identification of systemic risk themes, and enable faster, more informed risk decisions at project and portfolio level.",
+      "important_files": [
+        {
+          "path": "3b RIO Co-lab README.txt",
+          "purpose": "Overview of the RIO Co\u2011lab concept, agent set, data, dashboard, and submission artefacts."
+        },
+        {
+          "path": "RIO Co-lab agents/Programme Theme Agent.txt",
+          "purpose": "Defines an agent that analyses portfolio risk registers to identify dominant, non\u2011overlapping risk themes."
+        },
+        {
+          "path": "RIO Co-lab agents/Risk Description Assessment Agent.txt",
+          "purpose": "Evaluates the quality of risk descriptions and provides structured, explainable improvement feedback."
+        }
+      ],
+      "required_fields": {
+        "summary": "A multi\u2011agent AI solution for analysing, summarising, and improving risk\u2011register quality and insight.",
+        "problem": "Large risk registers are difficult to interpret, often contain poor\u2011quality descriptions, and fail to highlight systemic issues or recent change.",
+        "approach": "Apply multiple specialist AI agents to analyse risk registers by role and purpose, outputting structured insights that feed a central dashboard.",
+        "deliverables": "Agent instruction sets, example input data, a Power BI dashboard, and a recorded demonstration video."
+      },
+      "thumbnail_path": "",
+      "topics": [
+        "solution-centre",
+        "hack25",
+        "challenge3",
+        "large-language-models",
+        "agentic-ai",
+        "power-bi",
+        "json",
+        "data-analytics",
+        "risk-management",
+        "risk-register",
+        "assurance",
+        "automation",
+        "data-visualisation"
+      ],
+      "technologies": [
+        "Large Language Models",
+        "Agentic AI",
+        "Power BI",
+        "JSON",
+        "Data Analytics"
+      ],
+      "members": []
+    }
+  ]
+}
